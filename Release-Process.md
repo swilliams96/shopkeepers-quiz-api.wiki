@@ -1,5 +1,3 @@
-# Release Process
-
 Below is the outline for the process of releasing and deploying a new version of the Shopkeeper's Quiz API.
 
 ### 1. Create a release branch
